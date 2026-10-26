@@ -65,3 +65,19 @@ document.querySelector('.faq-list')?.addEventListener('click', function(e) {
     trigger.setAttribute('aria-expanded', 'true');
   }
 });
+
+// WhatsApp enquiry tracking (GA4 + Meta Pixel)
+document.addEventListener('click', function(e) {
+  const link = e.target.closest('a[href*="wa.me/"]');
+  if (!link) return;
+  if (typeof gtag === 'function') {
+    gtag('event', 'whatsapp_click', {
+      event_category: 'enquiry',
+      event_label: location.pathname,
+      transport_type: 'beacon'
+    });
+  }
+  if (typeof fbq === 'function') {
+    fbq('track', 'Contact');
+  }
+});
