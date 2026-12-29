@@ -103,7 +103,7 @@
 
   <!-- PAGE HERO -->
   <div class="page-hero">
-    <div class="page-hero-bg" style="background-image: url('images/riders-trail.jpeg'); background-position: center 40%"></div>
+    <div class="page-hero-bg" style="background-image: url('images/web/riders-trail.webp'); background-position: center 40%"></div>
     <div class="page-hero-overlay"></div>
     <div class="page-hero-content">
       <span class="eyebrow">Events in the Southern Drakensberg</span>
@@ -149,18 +149,6 @@
       <h2 class="section-title reveal">Events to look out for.</h2>
       <p class="section-lead reveal">These regulars haven't published their next dates yet — we'll add them to the calendar as soon as they're confirmed.</p>
       <div class="tbc-list">
-        <div class="rest-card reveal">
-          <div class="rest-name">Euro Steel Drak Descent</div>
-          <div class="rest-dist">Returning 2027 · usually October</div>
-          <p class="rest-desc">Two-day GPS-navigated mountain bike adventure tracing the uMzimkulu river valley.</p>
-          <div class="rest-phone"><a href="https://drakdescent.co.za" target="_blank" rel="noopener">drakdescent.co.za</a></div>
-        </div>
-        <div class="rest-card reveal">
-          <div class="rest-name">Euro Steel Run the Rivers</div>
-          <div class="rest-dist">Returning 2027 · usually late January</div>
-          <p class="rest-desc">Two-day green trail-running event along the Underberg rivers, from Wild Dog Estate.</p>
-          <div class="rest-phone"><a href="https://runtherivers.co.za" target="_blank" rel="noopener">runtherivers.co.za</a></div>
-        </div>
         <div class="rest-card reveal">
           <div class="rest-name">Sani Dragon MTB</div>
           <div class="rest-dist">Usually late September</div>
@@ -218,7 +206,7 @@
           <div class="footer-tagline">A private mountain retreat in the heart of the Southern Drakensberg.</div>
           <div class="footer-address">5 Pin Oak Lane<br>Underberg · KwaZulu-Natal<br>South Africa</div>
           <div class="managed-by">
-            <a href="https://underbergaccommodation.co.za/" target="_blank" rel="noopener"><img src="images/underberg-accommodation-logo.png" alt="Underberg Accommodation logo"></a>
+            <a href="https://underbergaccommodation.co.za/" target="_blank" rel="noopener"><img src="images/underberg-accommodation-logo.png" alt="Underberg Accommodation logo" loading="lazy"></a>
             <span>Proudly managed by <a href="https://underbergaccommodation.co.za/" target="_blank" rel="noopener">Underberg Accommodation</a></span>
           </div>
         </div>
@@ -264,7 +252,7 @@
 
   <script src="js/main.js"></script>
   <script>
-  // ── Events data (confirmed dates as of July 2026) ──
+  // ── Events data (confirmed dates as of December 2026) ──
   const EVENTS = [
     // 2026
     {y:2026,m:6,d:25,cat:"race",title:"Underberg Gran Fondo",loc:"The Olde Duck, Drak Gardens Road",desc:"Gravel cycling race with 45 km, 90 km and 140 km routes through the Underberg farmlands. 8 AM start.",link:"https://underberggranfondo.co.za"},
@@ -277,7 +265,6 @@
     {y:2026,m:8,d:4,cat:"race",title:"Putt for a Purpose",loc:"Underberg Country Club",desc:"Charity golf day at the country club.",link:"https://drakensberg.org/events/%e2%9b%b3%e2%9d%a4%ef%b8%8f-putt-for-a-purpose-%e2%9d%a4%ef%b8%8f%e2%9b%b3/"},
     {y:2026,m:8,d:5,cat:"local",title:"Pevensey Fete",loc:"Underberg Primary School",desc:"A proper country fete — stalls, teas and local produce.",link:"https://drakensberg.org/events/%e2%9c%a8-pevensey-fete%f0%9f%8e%88/"},
     {y:2026,m:8,d:5,cat:"fest",title:"Family Fun Day",loc:"Underberg",desc:"A family fun day in the village — music, games and food.",link:"https://drakensberg.org/events/%f0%9f%8e%89%f0%9f%91%a8%f0%9f%91%a9%f0%9f%91%a7%f0%9f%91%a6-family-fun-day-%f0%9f%8e%b6%f0%9f%8c%88/"},
-    {y:2026,m:8,d:18,end:20,cat:"race",title:"Sani Seeker MTB",loc:"Glencairn Farm, Himeville",desc:"Two-day mountain bike stage race at Glencairn Farm near Sani Pass — 50 km a day on forest trails, river crossings and Drakensberg climbs, with a cloverleaf layout so there is no travel between stages. Built for every level of rider, juniors included, with tented accommodation, six meals and a festival race village.",link:"https://www.saniseeker.co.za"},
     {y:2026,m:8,d:19,cat:"race",title:"Rhino Peak Challenge",loc:"Garden Castle",desc:"Fundraising summit run and hike to the top of Rhino Peak for rhino conservation.",link:"https://drakensberg.org/events/%f0%9f%a6%8f-rhino-peak-challenge-%f0%9f%8f%94%ef%b8%8f/"},
     {y:2026,m:8,d:24,end:26,cat:"race",title:"UHTFC Stillwater Festival",loc:"Underberg stillwaters (venues TBA)",desc:"Three-day stillwater fly fishing festival — 15 teams of two anglers on premium Underberg dams, with meals and entertainment. R1,800 per angler; non-fishing family welcome. Hosted by the Underberg-Himeville Trout Fishing Club.",link:"https://uhtfc.org.za/festivals/stillwater-festival"},
     {y:2026,m:9,d:2,end:4,cat:"race",title:"SA Junior Boys Polo Fixture",loc:"Underberg",desc:"International junior polo fixture hosted in Underberg.",link:"https://drakensberg.org/events/%f0%9f%87%bf%f0%9f%87%a6-sa-junior-boys-polo-international-fixture-%f0%9f%8f%87/"},
@@ -288,12 +275,20 @@
     {y:2026,m:10,d:14,cat:"race",title:"Sani Stagger",loc:"Sani Pass",desc:"South Africa's steepest marathon — 42.2 km and 21.1 km up Sani Pass, plus trail and gravel events. 2026 edition is sold out.",link:"https://sanistagger.co.za"},
     {y:2026,m:10,d:14,cat:"fest",title:"Food & Wine Show",loc:"Underberg",desc:"A day of local food, wine and producers in the village.",link:"https://drakensberg.org/events/%f0%9f%8d%b7%f0%9f%8d%87-food-wine-show-%f0%9f%8d%87%f0%9f%8d%b7/"},
     {y:2026,m:10,d:20,end:22,cat:"fest",title:"Awaken Yoga Festival",loc:"Glencairn Farm, Himeville",desc:"Wellness festival with 30+ teachers of yoga, meditation, pilates and dance across 6 stages — plus trail runs.",link:"https://awakenyogafestival.org"},
+    {y:2026,m:11,d:4,end:6,cat:"race",title:"Sani Seeker MTB",loc:"Glencairn Farm, Himeville",desc:"Two-day mountain bike stage race at Glencairn Farm near Sani Pass — 50 km a day on forest trails, river crossings and Drakensberg climbs, with a cloverleaf layout so there is no travel between stages. Built for every level of rider, juniors included, with tented accommodation, six meals and a festival race village.",link:"https://www.saniseeker.co.za"},
+    {y:2026,m:11,d:30,cat:"race",title:"Crusaders FastDrak",loc:"Castleburn Bridge to Umzimkulu River Lodge",desc:"One-day 60 km paddle down the uMzimkulu with two portages, plus a short course option. Reverse order start and lucky draw prizes.",link:"https://drakensberg.org/events/%f0%9f%9a%a3%e2%99%82%ef%b8%8f%f0%9f%8c%8a-crusaders-fastdrak-%f0%9f%8c%8a%f0%9f%9a%a3%e2%99%80%ef%b8%8f/"},
+    {y:2026,m:11,d:31,cat:"fest",title:"New Year's Eve Bash",loc:"The Old Hatchery, Drakensberg Gardens Road",desc:"Nostalgia-themed New Year's Eve party with lamb on the spit, music, dancing and a midnight countdown. Limited to 100 guests, advance tickets essential, shuttle to and from Underberg included. 6 PM start.",link:"https://drakensberg.org/events/%f0%9f%8e%89%f0%9f%a5%82-new-years-eve-bash-%f0%9f%a5%82%f0%9f%8e%89%f0%9f%8e%a3-%f0%9f%93%8dthe-old-hatchery/"},
     // 2027
     {y:2027,m:0,d:30,end:31,cat:"race",title:"N3TC Drak Challenge",loc:"uMzimkulu River, from Castleburn Bridge",desc:"The famous two-day, 72 km whitewater canoe marathon down the uMzimkulu — one of SA's best-loved river races.",link:"https://drak.co.za"},
+    {y:2027,m:0,d:30,end:31,cat:"race",title:"Euro Steel Drak Descent",loc:"Underberg, uMzimkulu river valley",desc:"Two-day GPS-navigated mountain bike adventure tracing the uMzimkulu river valley, with team, solo and shorter MTB Challenge options.",link:"https://drakdescent.co.za"},
+    {y:2027,m:0,d:30,end:31,cat:"race",title:"Euro Steel Run the Rivers",loc:"Wild Dog Estate, Underberg",desc:"Two-day green trail-running event along the Underberg rivers: 21 km and 18 km, or the Lite option of 14 km and 8 km. Entries close 25 January 2027.",link:"https://runtherivers.co.za"},
+    {y:2027,m:1,d:7,cat:"local",title:"Sani Pass Flower Walk",loc:"Sani Pass, registration at Giant's Cup Café",desc:"Guided walk among the summit wildflowers of Sani Pass with botanist Elsa Pooley, transport up the pass included. Bring your passport, hiking boots, warm clothing and a packed lunch. 7 AM start.",link:"https://drakensberg.org/events/%f0%9f%8c%b8-sani-pass-flower-walk-%f0%9f%8c%b8/"},
     {y:2027,m:2,d:25,end:29,cat:"fest",title:"Splashy Fen Music Festival",loc:"Splashy Fen Farm, Bushman's Nek Road",desc:"South Africa's longest-running music festival — five days of live music, camping and food trucks just outside Underberg. Tickets on sale now.",link:"https://splashyfen.co.za"},
     {y:2027,m:3,d:23,end:25,cat:"race",title:"RMB Ultra-Trail Drakensberg",loc:"Glencairn Farm, Southern Drakensberg",desc:"Trail-running festival from 25 km to the UTD100 and Miler, over Sani Pass, Rhino Peak and Garden Castle.",link:"https://ultratraildrakensberg.com"},
     {y:2027,m:4,d:5,end:8,cat:"race",title:"KAP sani2c",loc:"Starts Glencairn, finishes Scottburgh",desc:"The iconic three-day, 270 km mountain bike stage race from the Southern Drakensberg to the sea. Entries open.",link:"https://sani2c.co.za"},
     {y:2027,m:4,d:20,end:23,cat:"race",title:"Giant's Cup Uncut",loc:"Giant's Cup Trail, from Sani Pass",desc:"Multi-day trail run and hike along the classic Giant's Cup Trail through the Maloti-Drakensberg World Heritage Site. Entries open 1 Sept 2026.",link:"https://thegiantscuptrail.com"},
+    {y:2027,m:9,d:8,end:10,cat:"race",title:"Glencairn Trail Run",loc:"Glencairn Farm, Himeville",desc:"Fully catered weekend trail-running festival at Glencairn Farm near Sani Pass.",link:"https://glencairntrailrun.co.za"},
+    {y:2027,m:10,d:13,cat:"race",title:"Sani Stagger",loc:"Sani Pass",desc:"South Africa's steepest marathon — 42.2 km and 21.1 km up Sani Pass, plus trail and gravel events. Entries open 3 March 2027.",link:"https://sanistagger.co.za"},
   ];
   // Farmers market: last Saturday of every month
   function lastSaturday(y,m){const last=new Date(y,m+1,0);const off=(last.getDay()-6+7)%7;return last.getDate()-off;}
